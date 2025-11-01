@@ -1,0 +1,8 @@
+# Ignore virtual environments and caches
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+uploads/
+data/
